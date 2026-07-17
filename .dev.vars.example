@@ -1,0 +1,2 @@
+# Local Wrangler secrets (not committed)
+DATABASE_URL="postgresql://alanibarra@localhost:5432/car_maintenance?schema=public"
